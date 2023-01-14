@@ -50,6 +50,8 @@ Modify Jdbc Url in following file:
 ```shell script
 CREATE DATABASE users;
 
+use users;
+
 CREATE TABLE `users` (
    `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
    `name` varchar(265) DEFAULT NULL,
