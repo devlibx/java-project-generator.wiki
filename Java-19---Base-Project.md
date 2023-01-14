@@ -17,7 +17,7 @@ This utility helps you to create a ready-to-run project with the following:
 mvn archetype:generate \
   -DarchetypeGroupId=io.github.devlibx.tools.java.maven \
   -DarchetypeArtifactId=project-generator \
-  -DarchetypeVersion= v2.0.8.java19 \
+  -DarchetypeVersion=v2.0.8.java19 \
   -DgroupId=com.dummy \
   -DartifactId=dummy-project \
   -Dpackage=com.dummy.pack \
