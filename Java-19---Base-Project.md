@@ -22,6 +22,9 @@ mvn archetype:generate \
   -DartifactId=dummy-project \
   -Dpackage=com.dummy.pack \
   -DinteractiveMode=false
+
+cd <project dir>
+xmllint --format pom.xml > pom.new ; mv pom.new pom.xml
 ```
 
 ---
