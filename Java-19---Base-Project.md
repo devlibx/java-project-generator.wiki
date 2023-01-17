@@ -9,7 +9,6 @@ This utility helps you to create a ready-to-run project with the following:
 6. Database health checks
 7. EasyHttp support - easy http provides resilient http sync/async client https://github.com/devlibx/easy/wiki/Http 
 
-
 ---
 
 #### Maven project generator 
@@ -17,7 +16,7 @@ This utility helps you to create a ready-to-run project with the following:
 mvn archetype:generate \
   -DarchetypeGroupId=io.github.devlibx.tools.java.maven \
   -DarchetypeArtifactId=project-generator \
-  -DarchetypeVersion=2.0.8.java19 \
+  -DarchetypeVersion=2.0.13.java19 \
   -DgroupId=com.dummy \
   -DartifactId=dummy-project \
   -Dpackage=com.dummy.pack \
